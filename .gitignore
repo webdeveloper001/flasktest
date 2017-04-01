@@ -1,0 +1,12 @@
+# Virtualenv
+.Python
+bin
+lib
+include
+*.py[cod]
+me
+
+# Mac OS X custom attribute files
+.DS_Store
+config.bat
+node_modules
